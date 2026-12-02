@@ -61,7 +61,10 @@ function Hero() {
         <span className="visual-star star-one">✳</span><span className="visual-star star-two">✦</span>
         <div className="visual-logo-card">
           <div className="visual-card-top"><span>PROTEÇÃO URBANA</span><b>MT</b></div>
-          <img src="/logo-mt.jpeg" alt="Logo MT Dedetizadora" />
+          <div className="logo-spinner" role="img" aria-label="Logo MT Dedetizadora">
+            <img className="logo-front" src="/logo-mt.jpeg" alt="" />
+            <img className="logo-back" src="/logo-mt.jpeg" alt="" aria-hidden="true" />
+          </div>
           <div className="visual-card-bottom"><span>ATENDIMENTO LOCAL</span><span className="mini-bars"><i /><i /><i /></span></div>
         </div>
         <div className="visual-location"><span className="location-pin">⌖</span><span><b>SÃO PAULO</b><small>Capital inteira</small></span></div>
